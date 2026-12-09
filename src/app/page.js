@@ -8,6 +8,15 @@ import ServicesSection from "@/components/ServicesSection";
 import HowItWorksSection from "@/components/HowItWorksSection";
 import PaymentMethodsSection from "@/components/PaymentMethodsSection";
 import KeyFeaturesSection from "@/components/KeyFeaturesSection";
+import StorySection from "@/components/StorySection";
+import AdvantagesSection from "@/components/AdvantagesSection";
+import WhoCanBenefitSection from "@/components/WhoCanBenefitSection";
+import AffiliateSection from "@/components/AffiliateSection";
+import WhyChooseUsSection from "@/components/WhyChooseUsSection";
+import TestimonialSection from "@/components/TestimonialSection";
+import CountriesSection from "@/components/CountriesSection";
+import FaqSection from "@/components/FaqSection";
+import BlogSection from "@/components/BlogSection";
 
 export default function Home() {
   return (
@@ -19,6 +28,15 @@ export default function Home() {
       <HowItWorksSection />
       <PaymentMethodsSection></PaymentMethodsSection>
       <KeyFeaturesSection></KeyFeaturesSection>
+      <StorySection></StorySection>
+      <AdvantagesSection></AdvantagesSection>
+      <WhoCanBenefitSection></WhoCanBenefitSection>
+      <AffiliateSection></AffiliateSection>
+      <WhyChooseUsSection></WhyChooseUsSection>
+      <TestimonialSection></TestimonialSection>
+      <CountriesSection></CountriesSection>
+      <FaqSection></FaqSection>
+      <BlogSection></BlogSection>
     </main>
   );
 }
