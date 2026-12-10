@@ -266,7 +266,7 @@ export default function StatsSection() {
             </motion.div>
 
             {/* Left Angled Orange Light Beam (Star 3.png) */}
-            <div className="pointer-events-none absolute left-0 top-1/2 -translate-y-1/2 w-[320px] sm:w-[480px] lg:w-[620px] select-none opacity-80">
+            <div className="pointer-events-none absolute left-0 top-1/2 -translate-y-1/2 w-[320px] sm:w-120 lg:w-155 select-none opacity-80">
                 <Image
                     src="/assets/Star 3.png"
                     alt=""
@@ -277,7 +277,7 @@ export default function StatsSection() {
             </div>
 
             {/* Right Angled Orange Light Beam (Star 2.png) */}
-            <div className="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 w-[320px] sm:w-[480px] lg:w-[620px] select-none opacity-80">
+            <div className="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 w-[320px] sm:w-120 lg:w-155 select-none opacity-80">
                 <Image
                     src="/assets/Star 2.png"
                     alt=""
@@ -375,7 +375,7 @@ function StatCard({ stat, delay }) {
             whileHover={{ y: -4 }}
         >
             <Card className="relative overflow-hidden rounded-2xl bg-[#111111]/90 border border-white/10 hover:border-[#ff7a2f]/40 transition-colors">
-                <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#ff6b1a]/20 to-transparent" />
+                <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-linear-to-t from-[#ff6b1a]/20 to-transparent" />
                 <Card.Content className="relative z-10 py-7 px-5 flex flex-col items-center text-center gap-2">
                     <div className="p-2.5 rounded-xl bg-[#ff7a2f]/10 text-[#ff7a2f] mb-1">
                         <Icon className="w-6 h-6 stroke-[1.75]" />

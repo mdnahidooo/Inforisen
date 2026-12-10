@@ -57,7 +57,7 @@ const FOOTER_COLUMNS = [
 
 export default function Footer() {
     return (
-        <footer className="relative pt-16 bg-[#050505] overflow-hidden border-t border-white/5">
+        <footer id="footer" className="relative pt-16 bg-[#050505] overflow-hidden border-t border-white/5">
             <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 {/* Top Row: Logo + Description & Social Icons */}
                 <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-8">

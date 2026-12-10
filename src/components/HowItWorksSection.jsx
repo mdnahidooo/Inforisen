@@ -59,7 +59,7 @@ export default function HowItWorksSection() {
             className="relative py-10 lg:py-8 lg:min-h-screen lg:flex lg:items-center bg-[#050505] overflow-hidden"
         >
             {/* Subtle Ambient Center Glow */}
-            <div className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[560px] h-[560px] rounded-full bg-[#ff6b1a]/10 blur-[140px]" />
+            <div className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-140 h-140 rounded-full bg-[#ff6b1a]/10 blur-[140px]" />
 
             <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
                 {/* Compact Header */}

@@ -9,7 +9,7 @@ export default function AffiliateSection() {
     return (
         <section className="relative py-20 lg:py-24 bg-[#050505] overflow-hidden">
             {/* Subtle Top-Right Warm Diagonal Glow */}
-            <div className="pointer-events-none absolute -top-24 right-0 w-[520px] h-[520px] rounded-full bg-[#ff6b1a]/15 blur-[140px]" />
+            <div className="pointer-events-none absolute -top-24 right-0 w-130 h-130 rounded-full bg-[#ff6b1a]/15 blur-[140px]" />
 
             {/* Center Grid Backdrop (Vector (2).png) */}
             <div className="pointer-events-none absolute inset-0 flex items-center justify-center select-none">
@@ -83,14 +83,14 @@ export default function AffiliateSection() {
                     <motion.div
                         animate={{ y: [0, -8, 0] }}
                         transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-                        className="relative w-full max-w-[440px]"
+                        className="relative w-full max-w-110"
                     >
                         <Image
                             src="/assets/Want-to-Earn-Money-with-Affiliate -&-Child-Panel-in-Bangladesh_.png"
                             alt="Affiliate & Child Panel Program"
                             width={480}
                             height={500}
-                            className="w-full h-auto object-contain mix-blend-lighten [mask-image:radial-gradient(ellipse_at_center,black_75%,transparent_100%)]"
+                            className="w-full h-auto object-contain mix-blend-lighten mask-[radial-gradient(ellipse_at_center,black_75%,transparent_100%)]"
                         />
                     </motion.div>
                 </motion.div>

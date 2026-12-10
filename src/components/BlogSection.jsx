@@ -78,7 +78,7 @@ export default function BlogSection() {
                             className="group flex flex-col"
                         >
                             {/* Thumbnail with Bottom-Right Pill Tag */}
-                            <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-4">
+                            <div className="relative w-full aspect-4/3 rounded-2xl overflow-hidden mb-4">
                                 <Image
                                     src={post.image}
                                     alt={post.title}

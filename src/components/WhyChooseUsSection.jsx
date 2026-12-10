@@ -68,7 +68,7 @@ export default function WhyChooseUsSection() {
                     fill
                     className="object-cover object-center opacity-35"
                 />
-                <div className="absolute inset-0 bg-gradient-to-b from-[#050505] via-transparent to-[#050505]" />
+                <div className="absolute inset-0 bg-linear-to-b from-[#050505] via-transparent to-[#050505]" />
             </div>
 
             <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">

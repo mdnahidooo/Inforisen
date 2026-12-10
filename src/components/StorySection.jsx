@@ -9,7 +9,7 @@ export default function StorySection() {
     return (
         <section className="relative py-20 lg:py-28 bg-[#050505] overflow-hidden">
             {/* Subtle Top-Right Diagonal Warm Light */}
-            <div className="pointer-events-none absolute -top-24 right-0 w-[520px] h-[520px] rounded-full bg-[#ff6b1a]/15 blur-[140px]" />
+            <div className="pointer-events-none absolute -top-24 right-0 w-130 h-130 rounded-full bg-[#ff6b1a]/15 blur-[140px]" />
 
             <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 {/* Left Story Copy */}
@@ -76,7 +76,7 @@ export default function StorySection() {
                 >
                     {/* Subtle Square Grid Behind the Rings */}
                     <div
-                        className="pointer-events-none absolute inset-0 opacity-20 [mask-image:radial-gradient(circle_at_center,black_40%,transparent_75%)]"
+                        className="pointer-events-none absolute inset-0 opacity-20 mask-[radial-gradient(circle_at_center,black_40%,transparent_75%)]"
                         style={{
                             backgroundImage:
                                 "linear-gradient(to right, rgba(255,122,47,0.25) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,122,47,0.25) 1px, transparent 1px)",
@@ -87,7 +87,7 @@ export default function StorySection() {
                     <motion.div
                         animate={{ y: [0, -8, 0] }}
                         transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-                        className="relative z-10 w-full max-w-[440px]"
+                        className="relative z-10 w-full max-w-110"
                     >
                         <Image
                             src="/assets/BitCoin.png"

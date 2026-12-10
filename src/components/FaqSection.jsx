@@ -61,7 +61,7 @@ export default function FaqSection() {
                     fill
                     className="object-cover object-center opacity-80"
                 />
-                <div className="absolute inset-0 bg-gradient-to-b from-[#050505] via-transparent to-[#050505]" />
+                <div className="absolute inset-0 bg-linear-to-b from-[#050505] via-transparent to-[#050505]" />
             </div>
 
             <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
@@ -114,7 +114,7 @@ export default function FaqSection() {
                             <div
                                 key={item.question}
                                 className={`transition-all duration-300 ${isOpen
-                                        ? "rounded-2xl bg-gradient-to-b from-[#f06418] to-[#cf4908] shadow-[0_12px_36px_rgba(255,107,26,0.25)] mb-2"
+                                        ? "rounded-2xl bg-linear-to-b from-[#f06418] to-[#cf4908] shadow-[0_12px_36px_rgba(255,107,26,0.25)] mb-2"
                                         : "border-b border-[#ff7a2f]/25"
                                     }`}
                             >
@@ -124,7 +124,7 @@ export default function FaqSection() {
                                     onClick={() => handleToggle(idx)}
                                     className={`w-full flex items-center justify-between gap-4 text-left cursor-pointer ${isOpen
                                             ? "px-6 pt-6 pb-3"
-                                            : "px-4 py-4 sm:py-5 hover:bg-white/[0.02]"
+                                            : "px-4 py-4 sm:py-5 hover:bg-white/2"
                                         }`}
                                 >
                                     <span

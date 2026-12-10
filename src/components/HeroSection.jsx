@@ -92,7 +92,7 @@ export default function HeroSection() {
                             width={620}
                             height={640}
                             priority
-                            className="w-full h-auto object-contain mix-blend-lighten [mask-image:radial-gradient(ellipse_at_center,black_70%,transparent_100%)]"
+                            className="w-full h-auto object-contain mix-blend-lighten mask-[radial-gradient(ellipse_at_center,black_70%,transparent_100%)]"
                         />
                     </motion.div>
                 </motion.div>

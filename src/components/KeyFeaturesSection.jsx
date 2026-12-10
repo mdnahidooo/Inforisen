@@ -59,9 +59,9 @@ export default function KeyFeaturesSection() {
         setPage((prev) => (prev === FEATURE_PAGES.length - 1 ? 0 : prev + 1));
 
     return (
-        <section className="relative py-20 lg:py-24 bg-[#050505] overflow-hidden">
+        <section id="features" className="relative py-20 lg:py-24 bg-[#050505] overflow-hidden">
             {/* Left Ambient Glow (Ellipse 1832.png) */}
-            <div className="pointer-events-none absolute left-0 top-1/2 -translate-y-1/2 w-[320px] sm:w-[460px] select-none opacity-85">
+            <div className="pointer-events-none absolute left-0 top-1/2 -translate-y-1/2 w-[320px] sm:w-115 select-none opacity-85">
                 <Image
                     src="/assets/EllipseLeft.png"
                     alt=""
@@ -72,7 +72,7 @@ export default function KeyFeaturesSection() {
             </div>
 
             {/* Right Ambient Glow (Ellipse 1833.png) */}
-            <div className="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 w-[320px] sm:w-[460px] select-none opacity-85">
+            <div className="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 w-[320px] sm:w-115 select-none opacity-85">
                 <Image
                     src="/assets/EllipseRight.png"
                     alt=""

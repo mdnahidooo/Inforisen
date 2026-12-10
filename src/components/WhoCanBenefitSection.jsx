@@ -109,7 +109,7 @@ export default function WhoCanBenefitSection() {
                             <div
                                 key={item.title}
                                 className={`transition-all duration-300 ${isOpen
-                                        ? "rounded-2xl bg-gradient-to-b from-[#f06418] to-[#cf4908] shadow-[0_12px_36px_rgba(255,107,26,0.25)] mb-2"
+                                        ? "rounded-2xl bg-linear-to-b from-[#f06418] to-[#cf4908] shadow-[0_12px_36px_rgba(255,107,26,0.25)] mb-2"
                                         : "border-b border-[#ff7a2f]/25"
                                     }`}
                             >
@@ -119,7 +119,7 @@ export default function WhoCanBenefitSection() {
                                     onClick={() => handleToggle(idx)}
                                     className={`w-full flex items-center justify-between gap-4 text-left cursor-pointer ${isOpen
                                             ? "px-6 pt-6 pb-3"
-                                            : "px-4 py-4 sm:py-5 hover:bg-white/[0.02]"
+                                            : "px-4 py-4 sm:py-5 hover:bg-white/2"
                                         }`}
                                 >
                                     <span

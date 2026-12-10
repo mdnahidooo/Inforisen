@@ -105,7 +105,7 @@ export default function ServicesSection() {
                             >
                                 {/* Left Visual Slot */}
                                 <div className="lg:col-span-5 flex justify-center">
-                                    <div className="relative w-full max-w-[380px]">
+                                    <div className="relative w-full max-w-95">
                                         <Image
                                             src="/assets/best-smm-panel-for-facebook.png"
                                             alt={activePlatform.heading}
@@ -148,7 +148,7 @@ export default function ServicesSection() {
                     </GlowButton>
                 </div>
 
-                <div className="mt-16 h-px w-full bg-gradient-to-r from-transparent via-[#ff7a2f]/50 to-transparent" />
+                <div className="mt-16 h-px w-full bg-linear-to-r from-transparent via-[#ff7a2f]/50 to-transparent" />
             </div>
         </section>
     );

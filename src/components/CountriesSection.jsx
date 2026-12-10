@@ -70,8 +70,8 @@ export default function CountriesSection() {
     return (
         <section className="relative py-20 lg:py-28 bg-[#050505] overflow-hidden">
             {/* Top-Left & Bottom-Right Ambient Glows */}
-            <div className="pointer-events-none absolute -top-24 -left-24 w-[460px] h-[460px] rounded-full bg-[#ff6b1a]/20 blur-[140px]" />
-            <div className="pointer-events-none absolute -bottom-24 -right-24 w-[460px] h-[460px] rounded-full bg-[#ff6b1a]/20 blur-[140px]" />
+            <div className="pointer-events-none absolute -top-24 -left-24 w-115 h-115 rounded-full bg-[#ff6b1a]/20 blur-[140px]" />
+            <div className="pointer-events-none absolute -bottom-24 -right-24 w-115 h-115 rounded-full bg-[#ff6b1a]/20 blur-[140px]" />
 
             <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                 {/* Header */}
@@ -104,7 +104,7 @@ export default function CountriesSection() {
                 {/* Staggered Overlapping Vertical Timeline */}
                 <div className="relative">
                     {/* Center Vertical Gradient Spine (Desktop) */}
-                    <div className="hidden md:block absolute left-1/2 -translate-x-1/2 top-14 bottom-14 w-[2px] bg-gradient-to-b from-[#ff7a2f] via-amber-200/45 to-[#ff7a2f]" />
+                    <div className="hidden md:block absolute left-1/2 -translate-x-1/2 top-14 bottom-14 w-0.5 bg-linear-to-b from-[#ff7a2f] via-amber-200/45 to-[#ff7a2f]" />
 
                     <div className="space-y-6 md:space-y-0">
                         {COUNTRIES.map((item, idx) => {
@@ -139,8 +139,8 @@ export default function CountriesSection() {
                                         {/* Fading Gradient Outer C-Bracket */}
                                         <div
                                             className={`relative p-[1.5px] rounded-2xl ${isLeft
-                                                    ? "bg-gradient-to-r from-transparent via-[#d97724]/45 to-[#ff944d]"
-                                                    : "bg-gradient-to-l from-transparent via-[#d97724]/45 to-[#ff944d]"
+                                                    ? "bg-linear-to-r from-transparent via-[#d97724]/45 to-[#ff944d]"
+                                                    : "bg-linear-to-l from-transparent via-[#d97724]/45 to-[#ff944d]"
                                                 }`}
                                         >
                                             <div className="rounded-[15px] bg-[#080706] p-2">

@@ -99,8 +99,8 @@ export default function TestimonialSection() {
 
             {/* Full-Width 4-Card Track */}
             <div className="relative w-full overflow-hidden">
-                <div className="pointer-events-none hidden lg:block absolute left-0 top-0 bottom-0 w-36 z-20 bg-gradient-to-r from-[#050505] via-[#050505]/70 to-transparent" />
-                <div className="pointer-events-none hidden lg:block absolute right-0 top-0 bottom-0 w-36 z-20 bg-gradient-to-l from-[#050505] via-[#050505]/70 to-transparent" />
+                <div className="pointer-events-none hidden lg:block absolute left-0 top-0 bottom-0 w-36 z-20 bg-linear-to-r from-[#050505] via-[#050505]/70 to-transparent" />
+                <div className="pointer-events-none hidden lg:block absolute right-0 top-0 bottom-0 w-36 z-20 bg-linear-to-l from-[#050505] via-[#050505]/70 to-transparent" />
 
                 <motion.div
                     animate={{ x: `calc(-${activeFloat * 34}% + 16%)` }}
@@ -120,7 +120,7 @@ export default function TestimonialSection() {
                                 {/* Speech Bubble Card */}
                                 <div
                                     className={`relative rounded-2xl p-6 sm:p-8 transition-colors duration-300 ${isCenter
-                                            ? "bg-gradient-to-b from-[#1a140f] via-[#0b0908] to-[#070605] border border-[#d97724]/55 shadow-[0_0_24px_rgba(217,119,36,0.08)]"
+                                            ? "bg-linear-to-b from-[#1a140f] via-[#0b0908] to-[#070605] border border-[#d97724]/55 shadow-[0_0_24px_rgba(217,119,36,0.08)]"
                                             : "bg-[#0a0908] border border-[#d97724]/20"
                                         }`}
                                 >
@@ -174,7 +174,7 @@ export default function TestimonialSection() {
                     <div className="w-full h-1.5 rounded-full bg-neutral-800/90 relative overflow-hidden">
                         <div
                             style={{ width: `${progress}%` }}
-                            className="h-full rounded-full bg-gradient-to-r from-emerald-400 via-[#ff7a2f] to-amber-200 transition-[width] duration-75"
+                            className="h-full rounded-full bg-linear-to-r from-emerald-400 via-[#ff7a2f] to-amber-200 transition-[width] duration-75"
                         />
                     </div>
 
