@@ -5,12 +5,12 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 
 const SOCIAL_LINKS = [
-    { name: "Facebook", src: "/assets/fb.png", href: "#" },
-    { name: "Instagram", src: "/assets/instagram.png", href: "#" },
-    { name: "LinkedIn", src: "/assets/linkedin.png", href: "#" },
-    { name: "X (Twitter)", src: "/assets/twitter.png", href: "#" },
-    { name: "TikTok", src: "/assets/tiktok.png", href: "#" },
-    { name: "Telegram", src: "/assets/telegram.png", href: "#" },
+    { name: "Facebook", src: "/assets/fb.jpg", href: "#" },
+    { name: "Instagram", src: "/assets/instagram.jpg", href: "#" },
+    { name: "LinkedIn", src: "/assets/linkedin.jpg", href: "#" },
+    { name: "X (Twitter)", src: "/assets/twitter.jpg", href: "#" },
+    { name: "TikTok", src: "/assets/tiktok.jpg", href: "#" },
+    { name: "Telegram", src: "/assets/telegram.jpg", href: "#" },
 ];
 
 const FOOTER_COLUMNS = [
@@ -167,9 +167,20 @@ export default function Footer() {
                 </div>
             </div>
 
-            {/* Bottom Oversized Glowing Wordmark + Ribbed Glass Overlay */}
-            <div className="relative w-full pt-12 pb-6 flex justify-center items-end select-none pointer-events-none">
-                <div className="relative z-0 w-full max-w-4xl px-6 pb-10 sm:pb-14 flex justify-center">
+            {/* Bottom Sunrise Glow + Oversized Wordmark + Taller Translucent Ribbed Glass */}
+            <div className="relative w-full pt-12 pb-0 flex justify-center items-end select-none pointer-events-none overflow-hidden">
+                {/* Soft Bottom Sunrise Glow */}
+                <div className="absolute inset-x-0 bottom-0 h-52 sm:h-60 z-0">
+                    <Image
+                        src="/assets/bg bottom.jpg"
+                        alt=""
+                        fill
+                        className="object-cover object-bottom mix-blend-screen opacity-50 [mask-image:linear-gradient(to_top,black_25%,transparent_100%)]"
+                    />
+                </div>
+
+                {/* Oversized Glowing Wordmark */}
+                <div className="relative z-10 w-full max-w-4xl px-6 pb-14 sm:pb-16 flex justify-center">
                     <Image
                         src="/assets/bottom Inforisen.png"
                         alt="Inforisen"
@@ -179,13 +190,13 @@ export default function Footer() {
                     />
                 </div>
 
-                {/* Taller Horizontal Ribbed Glass Effect */}
-                <div className="absolute inset-x-0 bottom-0 h-32 sm:h-40 z-10">
+                {/* Taller, More Transparent & Lowered Ribbed Glass Effect */}
+                <div className="absolute inset-x-0 -bottom-4 h-36 sm:h-44 z-20 backdrop-blur-[1.5px]">
                     <Image
                         src="/assets/glass effect.png"
                         alt=""
                         fill
-                        className="object-cover object-bottom mix-blend-screen opacity-85"
+                        className="object-cover object-bottom mix-blend-screen opacity-45"
                     />
                 </div>
             </div>

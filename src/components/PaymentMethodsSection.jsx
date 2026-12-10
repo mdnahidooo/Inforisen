@@ -12,12 +12,12 @@ const PAYMENT_NODES = [
     { id: "nexus", name: "DBBL Nexus", src: "/assets/Nexus pay.png", pos: "left-1/2 -translate-x-1/2 top-[43%]" },
     { id: "mastercard", name: "Mastercard", src: "/assets/mastercard.png", pos: "right-[21%] top-[24%]" },
     // Middle Ring
-    { id: "bkash", name: "bKash", src: "/assets/bkash.png", pos: "left-[32%] top-[59%]" },
-    { id: "nagad", name: "Nagad", src: "/assets/nagad.png", pos: "right-[32%] top-[59%]" },
+    { id: "bkash", name: "bKash", src: "/assets/Bkash.png", pos: "left-[32%] top-[59%]" },
+    { id: "nagad", name: "Nagad", src: "/assets/Nagad.png", pos: "right-[32%] top-[59%]" },
     // Outer Ring
-    { id: "visa", name: "Visa", src: "/assets/visa.png", pos: "left-[10%] top-[69%]" },
-    { id: "unionpay", name: "UnionPay", src: "/assets/unionpay.png", pos: "left-1/2 -translate-x-1/2 top-[80%]" },
-    { id: "upay", name: "Upay", src: "/assets/upay.png", pos: "right-[10%] top-[69%]" },
+    { id: "visa", name: "Visa", src: "/assets/Visa.png", pos: "left-[10%] top-[69%]" },
+    { id: "unionpay", name: "UnionPay", src: "/assets/UnionPay.png", pos: "left-1/2 -translate-x-1/2 top-[80%]" },
+    { id: "upay", name: "Upay", src: "/assets/Upay.png", pos: "right-[10%] top-[69%]" },
 ];
 
 const ORBIT_DOTS = [
