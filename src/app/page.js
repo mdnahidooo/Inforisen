@@ -17,6 +17,7 @@ import TestimonialSection from "@/components/TestimonialSection";
 import CountriesSection from "@/components/CountriesSection";
 import FaqSection from "@/components/FaqSection";
 import BlogSection from "@/components/BlogSection";
+import PaymentGatewaysSection from "@/components/PaymentGatewaysSection";
 
 export default function Home() {
   return (
@@ -37,6 +38,7 @@ export default function Home() {
       <CountriesSection></CountriesSection>
       <FaqSection></FaqSection>
       <BlogSection></BlogSection>
+      <PaymentGatewaysSection></PaymentGatewaysSection>
     </main>
   );
 }
