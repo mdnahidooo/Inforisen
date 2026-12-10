@@ -18,6 +18,7 @@ import CountriesSection from "@/components/CountriesSection";
 import FaqSection from "@/components/FaqSection";
 import BlogSection from "@/components/BlogSection";
 import PaymentGatewaysSection from "@/components/PaymentGatewaysSection";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -34,11 +35,13 @@ export default function Home() {
       <WhoCanBenefitSection></WhoCanBenefitSection>
       <AffiliateSection></AffiliateSection>
       <WhyChooseUsSection></WhyChooseUsSection>
+      <KeyFeaturesSection></KeyFeaturesSection>
       <TestimonialSection></TestimonialSection>
       <CountriesSection></CountriesSection>
       <FaqSection></FaqSection>
       <BlogSection></BlogSection>
       <PaymentGatewaysSection></PaymentGatewaysSection>
+      <Footer></Footer>
     </main>
   );
 }
