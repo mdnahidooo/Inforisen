@@ -78,10 +78,10 @@ export default function PaymentMethodsSection() {
                 </div>
 
                 {/* Desktop / Tablet 3-Ring Elliptical Orbit Vector */}
-                <div className="hidden sm:block relative w-full max-w-4xl mx-auto h-[360px] md:h-[400px] mt-4 select-none">
+                <div className="hidden sm:block relative w-full max-w-4xl mx-auto h-90 md:h-100 mt-4 select-none">
                     {/* Outer Ellipse Ring (Ring 3) */}
                     <div
-                        className="absolute left-1/2 -translate-x-1/2 bottom-4 w-[92%] h-[250px] rounded-[100%] border border-[#ff7a2f]/15 pointer-events-none"
+                        className="absolute left-1/2 -translate-x-1/2 bottom-4 w-[92%] h-62.5 rounded-[100%] border border-[#ff7a2f]/15 pointer-events-none"
                         style={{
                             background:
                                 "radial-gradient(ellipse at 50% 100%, rgba(255, 122, 47, 0.14) 0%, rgba(28, 18, 12, 0.45) 55%, transparent 85%)",
@@ -90,7 +90,7 @@ export default function PaymentMethodsSection() {
 
                     {/* Middle Ellipse Ring (Ring 2) */}
                     <div
-                        className="absolute left-1/2 -translate-x-1/2 bottom-[72px] w-[72%] h-[200px] rounded-[100%] border border-[#ff7a2f]/15 pointer-events-none"
+                        className="absolute left-1/2 -translate-x-1/2 bottom-18 w-[72%] h-50 rounded-[100%] border border-[#ff7a2f]/15 pointer-events-none"
                         style={{
                             background:
                                 "radial-gradient(ellipse at 50% 100%, rgba(255, 122, 47, 0.16) 0%, rgba(24, 16, 11, 0.45) 55%, transparent 85%)",
@@ -99,7 +99,7 @@ export default function PaymentMethodsSection() {
 
                     {/* Inner Ellipse Ring (Ring 1) */}
                     <div
-                        className="absolute left-1/2 -translate-x-1/2 bottom-[140px] w-[52%] h-[155px] rounded-[100%] border border-[#ff7a2f]/20 pointer-events-none"
+                        className="absolute left-1/2 -translate-x-1/2 bottom-35 w-[52%] h-38.75 rounded-[100%] border border-[#ff7a2f]/20 pointer-events-none"
                         style={{
                             background:
                                 "radial-gradient(ellipse at 50% 100%, rgba(255, 122, 47, 0.2) 0%, rgba(20, 14, 10, 0.5) 60%, transparent 90%)",

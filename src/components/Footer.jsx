@@ -5,12 +5,12 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 
 const SOCIAL_LINKS = [
-    { name: "Facebook", src: "/assets/fb.jpg", href: "#" },
-    { name: "Instagram", src: "/assets/instagram.jpg", href: "#" },
-    { name: "LinkedIn", src: "/assets/linkedin.jpg", href: "#" },
-    { name: "X (Twitter)", src: "/assets/twitter.jpg", href: "#" },
-    { name: "TikTok", src: "/assets/tiktok.jpg", href: "#" },
-    { name: "Telegram", src: "/assets/telegram.jpg", href: "#" },
+    { name: "Facebook", src: "/assets/fb.png", href: "#" },
+    { name: "Instagram", src: "/assets/instagram.png", href: "#" },
+    { name: "LinkedIn", src: "/assets/linkedin.png", href: "#" },
+    { name: "X (Twitter)", src: "/assets/twitter.png", href: "#" },
+    { name: "TikTok", src: "/assets/tiktok.png", href: "#" },
+    { name: "Telegram", src: "/assets/telegram.png", href: "#" },
 ];
 
 const FOOTER_COLUMNS = [
@@ -104,7 +104,7 @@ export default function Footer() {
                 </div>
 
                 {/* Orange Divider */}
-                <div className="h-px w-full bg-gradient-to-r from-[#ff7a2f]/40 via-[#ff7a2f]/60 to-[#ff7a2f]/20 mb-10" />
+                <div className="h-px w-full bg-linear-to-r from-[#ff7a2f]/40 via-[#ff7a2f]/60 to-[#ff7a2f]/20 mb-10" />
 
                 {/* 5-Column Links Grid */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 pb-12">
@@ -112,7 +112,7 @@ export default function Footer() {
                     <div className="lg:col-span-4 space-y-5">
                         <div className="space-y-1.5">
                             <h3 className="text-xs font-semibold text-[#ff7a2f]">Address</h3>
-                            <p className="text-xs text-neutral-300 leading-relaxed max-w-[240px]">
+                            <p className="text-xs text-neutral-300 leading-relaxed max-w-60">
                                 Daffodil Smart City, Birulia, Savar, Dhaka-1216, Bangladesh
                             </p>
                         </div>
@@ -175,7 +175,7 @@ export default function Footer() {
                         src="/assets/bg bottom.jpg"
                         alt=""
                         fill
-                        className="object-cover object-bottom mix-blend-screen opacity-50 [mask-image:linear-gradient(to_top,black_25%,transparent_100%)]"
+                        className="object-cover object-bottom mix-blend-screen opacity-50 mask-[linear-gradient(to_top,black_25%,transparent_100%)]"
                     />
                 </div>
 
